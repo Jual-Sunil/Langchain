@@ -1,0 +1,15 @@
+PyPDF2
+arxiv
+fastapi
+uvicorn
+sse_starlette
+bs4
+pypdf
+chromadb
+faiss-cpu
+cassio
+beautifulsoup4
+wikipedia
+python-dotenv
+streamlit
+sentence_transformers
